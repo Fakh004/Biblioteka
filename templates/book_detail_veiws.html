@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Book Details{% endblock title %}
+
+{% block main %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="book-card-neon">
+
+                <div class="book-img-wrapper">
+                    <img style="width: 100%;" src="{{ book.image.url }}" 
+                         class="book-img"
+                         alt="{{ book.book_name }}">
+                </div>
+
+                <div class="book-info p-4">
+
+                    <h2 class="book-title" style="color: white;">{{ book.book_name }}</h2>
+
+                    <div class="book-details-grid mt-3">
+                        <p class="book-meta"><strong>Author:</strong> {{ book.author }}</p>
+                        <p class="book-meta"><strong>Category:</strong> {{ book.category }}</p>
+                        <p class="book-meta"><strong>Pages:</strong> {{ book.pages }}</p>
+                    </div>
+
+                    <p class="book-desc mt-3">{{ book.description }}</p>
+
+                    <div class="mt-3">
+                        <span class="book-rating" style="color: red;">⭐ {{ book.reyting }}</span>
+                    </div>
+
+                    <div class="neon-actions text-center mt-4">
+                        <a href="{% url 'book_edit' book.id %}" class="btn-neon btn-blue me-2">✏️ Update</a>
+                        <a href="{% url 'book_delete' book.id %}" class="btn-neon btn-red me-2">🗑️ Delete</a>
+                        <a href="{% url 'book_list' %}" class="btn-neon btn-gray">🔙 Go Back</a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock main %}

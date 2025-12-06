@@ -1,0 +1,66 @@
+.book-card-neon {
+    background: #0f131d;
+    border: 1px solid rgba(0, 238, 255, 0.18);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.35s ease;
+    box-shadow: 0 0 18px rgba(0, 238, 255, 0.12);
+}
+
+.book-card-neon:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 35px rgba(0, 238, 255, 0.35);
+}
+
+.book-img-wrapper {
+    overflow: hidden;
+}
+
+.book-img-list {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.book-card-neon:hover .book-img-list {
+    transform: scale(1.07);
+}
+
+.book-title-small {
+    font-size: 1.3rem;
+    color: #00eaff;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px #00eaff;
+}
+
+.book-meta {
+    color: #a3d6ff;
+    margin-bottom: 6px;
+}
+
+.book-rating-sm {
+    background: #ffe066;
+    padding: 6px 12px;
+    border-radius: 10px;
+    color: #000;
+    font-weight: 700;
+    font-size: 0.95rem;
+    box-shadow: 0 0 12px rgba(255, 224, 102, 0.6);
+}
+
+.btn-view {
+    background: transparent;
+    border: 1px solid #00eaff;
+    color: #00eaff;
+    font-weight: 600;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.btn-view:hover {
+    background: #00eaff;
+    color: #000;
+    box-shadow: 0 0 15px #00eaff;
+}

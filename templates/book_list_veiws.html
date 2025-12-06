@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}
+📚 Book List
+{% endblock title %}
+
+{% block main %}
+<div class="container py-5">
+    <h1 class="text-center mb-5 fw-bold neon-text">Our Book Collection</h1>
+
+    <div class="row g-4">
+        {% for book in books %}
+        <div class="col-md-4">
+            <div class="book-card-neon h-100">
+
+                <div class="book-img-wrapper">
+                    <img src="{{ book.image.url }}" 
+                         class="book-img-list" 
+                         alt="{{ book.book_name }}">
+                </div>
+
+                <div class="p-4">
+                    <h5 class="book-title-small">{{ book.book_name }}</h5>
+
+                    <p class="book-meta"><strong>Author:</strong> {{ book.author }}</p>
+                    <p class="book-meta"><strong>Published:</strong> {{ book.publication_date }}</p>
+                    <p class="book-meta"><strong>Pages:</strong> {{ book.pages }}</p>
+
+                    <span class="book-rating-sm">⭐ {{ book.reyting }}</span>
+
+                    <a href="{% url 'book_detail_veiw' book.pk %}" 
+                       class="btn btn-view mt-3 w-100">
+                       View Details
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        {% empty %}
+        <div class="col-12 text-center text-muted">
+            <p>No books available yet 📖</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock main %}

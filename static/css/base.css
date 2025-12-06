@@ -1,0 +1,129 @@
+  body {
+    background: linear-gradient(135deg, red 15%, #c3cfe2 90%);
+   }
+.neon-header {
+  background: linear-gradient(90deg, #0a002b, #003366, #0a002b);
+  background-size: 200% 200%;
+  animation: gradientFlow 8s ease infinite;
+  box-shadow: 0 0 20px #00d4ff55;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.neon-text {
+  color: #00d4ff;
+  text-shadow: 0 0 5px #00d4ff, 0 0 15px #00d4ff;
+  transition: 0.3s;
+}
+.neon-text:hover {
+  text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+}
+
+.navbar .nav-link {
+  color: #ccc;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+}
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #00d4ff;
+  transition: 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #00d4ff;
+}
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.btn-glow {
+  border: 2px solid #00d4ff;
+  color: #00d4ff;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #00d4ff55;
+}
+.btn-glow:hover {
+  background: #00d4ff;
+  color: #000;
+  box-shadow: 0 0 25px #00ffff;
+}
+
+body {
+  padding-top: 80px;
+  background-color: #02021e;
+  font-family: 'Poppins', sans-serif;
+}
+
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+.footer-neon {
+    background: #070b12;
+    border-top: 1px solid rgba(0, 255, 255, 0.35);
+    box-shadow: 0 -6px 25px rgba(0, 255, 255, 0.18);
+    margin-top: 80px;
+}
+
+.footer-inner {
+    text-align: center;
+}
+
+.footer-brand {
+    color: #00eaff;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-shadow: 0 0 12px #00eaff;
+}
+
+.footer-text {
+    color: #a9dfff;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.footer-icon {
+    font-size: 1.4rem;
+    color: #00eaff;
+    transition: 0.3s ease;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+.footer-icon:hover {
+    color: #fff;
+    text-shadow: 0 0 18px #00eaff;
+    transform: scale(1.18);
+}
+
+.footer-neon::before {
+    content: "";
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #00eaff, transparent);
+    display: block;
+    box-shadow: 0 0 18px #00eaff;
+}
